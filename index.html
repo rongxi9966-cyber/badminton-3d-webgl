@@ -27,7 +27,7 @@
 <div id="wrap">
   <canvas id="unity-canvas" tabindex="-1"></canvas>
   <div id="loading">
-    <div style="font-size:20px;font-weight:600;">羽毛球 3D · 网页预览版 v17</div>
+    <div style="font-size:20px;font-weight:600;">羽毛球 3D · 网页预览版 v18</div>
     <div id="bar"><div id="fill"></div></div>
     <div id="tip">正在加载…首次打开约需下载二十几 MB，请用 Wi-Fi。建议横屏全屏游玩。</div>
   </div>
@@ -49,7 +49,7 @@
   MANIFEST.files.forEach(function(f){ totalChunks += f.chunks.length; });
   function fetchChunks(file){
     return Promise.all(file.chunks.map(function(name){
-      return fetch(name + "?v=17", {cache:"no-store"}).then(function(r){
+      return fetch(name + "?v=18", {cache:"no-store"}).then(function(r){
         if(!r.ok) throw new Error(name + " HTTP " + r.status);
         return r.text();
       }).then(function(t){
@@ -72,7 +72,7 @@
       companyName: "Rongxi", productName: "Badminton3D", productVersion: "17"
     };
     var script = document.createElement("script");
-    script.src = "Build/WebGL.loader.js?v=17";
+    script.src = "Build/WebGL.loader.js?v=18";
     script.onload = function(){
       createUnityInstance(canvas, config, function(progress){
         fill.style.width = (60 + progress * 40) + "%";
