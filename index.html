@@ -1,1 +1,89 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>badminton-3d-webgl</title></head><body><h1>badminton-3d-webgl</h1><p>Coming soon.</p></body></html>
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>Badminton3D</title>
+<style>
+  html,body{margin:0;padding:0;width:100%;height:100%;overflow:hidden;background:#0b1e2d;
+    font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;
+    -webkit-user-select:none;user-select:none;-webkit-touch-callout:none;}
+  #wrap{position:fixed;inset:0;}
+  #unity-canvas{width:100%;height:100%;display:block;touch-action:none;background:#0b1e2d;}
+  #loading{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;
+    justify-content:center;color:#dff3ff;gap:14px;z-index:2;}
+  #bar{width:min(70vw,420px);height:10px;border-radius:5px;background:rgba(255,255,255,.18);overflow:hidden;}
+  #fill{height:100%;width:0%;background:#37c8a3;border-radius:5px;transition:width .2s;}
+  #tip{font-size:14px;opacity:.85;text-align:center;padding:0 20px;}
+  #rotate{position:absolute;inset:0;display:none;align-items:center;justify-content:center;
+    color:#fff;font-size:18px;background:rgba(5,15,25,.92);z-index:3;text-align:center;padding:24px;}
+  @media (orientation:portrait){#rotate{display:flex;}}
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="unity-canvas" tabindex="-1"></canvas>
+  <div id="loading">
+    <div style="font-size:20px;font-weight:600;">羽毛球 3D · 网页预览版</div>
+    <div id="bar"><div id="fill"></div></div>
+    <div id="tip">正在加载…首次打开约需下载二十几 MB，请用 Wi-Fi。建议横屏全屏游玩。</div>
+  </div>
+  <div id="rotate">请把手机横过来游玩 🏸</div>
+</div>
+<script>
+  var MANIFEST = {"files": [{"chunks": ["Build/WebGL.data.000.b64", "Build/WebGL.data.001.b64", "Build/WebGL.data.002.b64", "Build/WebGL.data.003.b64", "Build/WebGL.data.004.b64", "Build/WebGL.data.005.b64", "Build/WebGL.data.006.b64", "Build/WebGL.data.007.b64"], "sha256": "e0b0d09633240fdee1012d62c61940df0341a57a2cf3fecee0394dc12fa95abe"}, {"chunks": ["Build/WebGL.wasm.000.b64", "Build/WebGL.wasm.001.b64", "Build/WebGL.wasm.002.b64"], "sha256": "ade042042748ba8160786a918f28edf2090875411884b8396105ef3ccfb377ea"}, {"chunks": ["Build/WebGL.framework.js.000.b64"], "sha256": "6ff2e5363b533f93a6756cd50cd45673ce8d41137e927d8d209757f11f34c126"}]};
+  var canvas = document.querySelector("#unity-canvas");
+  var fill = document.querySelector("#fill");
+  var loading = document.querySelector("#loading");
+  var tip = document.querySelector("#tip");
+  function fitCanvas(){
+    var dpr = Math.min(window.devicePixelRatio || 1, 2);
+    canvas.width = Math.floor(window.innerWidth * dpr);
+    canvas.height = Math.floor(window.innerHeight * dpr);
+  }
+  window.addEventListener("resize", fitCanvas); fitCanvas();
+  var totalChunks = 0, doneChunks = 0;
+  MANIFEST.files.forEach(function(f){ totalChunks += f.chunks.length; });
+  function fetchChunks(file){
+    return Promise.all(file.chunks.map(function(name){
+      return fetch(name).then(function(r){
+        if(!r.ok) throw new Error(name + " HTTP " + r.status);
+        return r.text();
+      }).then(function(t){
+        doneChunks++;
+        fill.style.width = Math.round(doneChunks / totalChunks * 60) + "%";
+        return t;
+      });
+    })).then(function(parts){
+      var b64 = parts.join("");
+      var bin = atob(b64);
+      var bytes = new Uint8Array(bin.length);
+      for(var i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+      return URL.createObjectURL(new Blob([bytes]));
+    });
+  }
+  Promise.all(MANIFEST.files.map(fetchChunks)).then(function(urls){
+    var config = {
+      dataUrl: urls[0], codeUrl: urls[1], frameworkUrl: urls[2],
+      streamingAssetsUrl: "StreamingAssets",
+      companyName: "Rongxi", productName: "Badminton3D", productVersion: "1.0"
+    };
+    var script = document.createElement("script");
+    script.src = "Build/WebGL.loader.js";
+    script.onload = function(){
+      createUnityInstance(canvas, config, function(progress){
+        fill.style.width = (60 + progress * 40) + "%";
+      }).then(function(){
+        loading.style.display = "none"; canvas.focus();
+      }).catch(function(message){
+        tip.textContent = "加载失败：" + message + "（可刷新重试，或换 Chrome/Edge 打开）";
+      });
+    };
+    script.onerror = function(){ tip.textContent = "加载器下载失败，请检查网络后刷新。"; };
+    document.body.appendChild(script);
+  }).catch(function(e){
+    tip.textContent = "资源下载失败：" + e.message + "（请检查网络后刷新）";
+  });
+</script>
+</body>
+</html>
