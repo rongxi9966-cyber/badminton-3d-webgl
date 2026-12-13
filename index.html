@@ -27,14 +27,14 @@
 <div id="wrap">
   <canvas id="unity-canvas" tabindex="-1"></canvas>
   <div id="loading">
-    <div style="font-size:20px;font-weight:600;">羽你同行 · 网页预览版 v28</div>
+    <div style="font-size:20px;font-weight:600;">羽你同行 · 网页预览版 v29</div>
     <div id="bar"><div id="fill"></div></div>
     <div id="tip">正在加载…首次打开约需下载二十几 MB，请用 Wi-Fi。建议横屏全屏游玩。</div>
   </div>
   <div id="rotate">请把手机横过来游玩 🏸</div>
 </div>
 <script>
-  var MANIFEST = {"files": [{"chunks": ["Build/WebGL.data.0f71223a.000.b64", "Build/WebGL.data.0f71223a.001.b64", "Build/WebGL.data.0f71223a.002.b64", "Build/WebGL.data.0f71223a.003.b64"], "sha256": "0f71223a148c1951e55b6e9ea9eec7be46194f688f53a458b57473a515008798"}, {"chunks": ["Build/WebGL.wasm.22c30969.000.b64", "Build/WebGL.wasm.22c30969.001.b64"], "sha256": "22c309699a32cb216769bd094bb8fba943adca5d678af0942845ab4ff18aa66d"}, {"chunks": ["Build/WebGL.framework.js.b458f30e.000.b64"], "sha256": "b458f30e6fed14fd9c48f3a77e86937adc9f5d219fafb3053b77789c6701d010"}]};
+  var MANIFEST = {"files": [{"chunks": ["Build/WebGL.data.cc5eef06.000.b64", "Build/WebGL.data.cc5eef06.001.b64", "Build/WebGL.data.cc5eef06.002.b64", "Build/WebGL.data.cc5eef06.003.b64"], "sha256": "cc5eef0658a417c71ca067627b0407a89f316cdb599174145ec3e6e3118e6c2c"}, {"chunks": ["Build/WebGL.wasm.3277f19f.000.b64", "Build/WebGL.wasm.3277f19f.001.b64"], "sha256": "3277f19ff20e5fe57f117869524b408490ddcc2216f1d82e29347e9aec1f2d7c"}, {"chunks": ["Build/WebGL.framework.js.2b0f31f1.000.b64"], "sha256": "2b0f31f1fb527f2daff8c305c67e69e33a90d27b73470928e2aee9703d6fd4d1"}]};
   var canvas = document.querySelector("#unity-canvas");
   var fill = document.querySelector("#fill");
   var loading = document.querySelector("#loading");
@@ -69,7 +69,7 @@
     var config = {
       dataUrl: urls[0], codeUrl: urls[1], frameworkUrl: urls[2],
       streamingAssetsUrl: "StreamingAssets",
-      companyName: "Rongxi", productName: "羽你同行", productVersion: "28"
+      companyName: "Rongxi", productName: "羽你同行", productVersion: "29"
     };
     var script = document.createElement("script");
     script.src = "Build/WebGL.loader.js?v=27";
