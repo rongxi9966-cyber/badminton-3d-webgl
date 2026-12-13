@@ -27,14 +27,14 @@
 <div id="wrap">
   <canvas id="unity-canvas" tabindex="-1"></canvas>
   <div id="loading">
-    <div style="font-size:20px;font-weight:600;">羽毛球 3D · 网页预览版 v23</div>
+    <div style="font-size:20px;font-weight:600;">羽毛球 3D · 网页预览版 v24</div>
     <div id="bar"><div id="fill"></div></div>
     <div id="tip">正在加载…首次打开约需下载二十几 MB，请用 Wi-Fi。建议横屏全屏游玩。</div>
   </div>
   <div id="rotate">请把手机横过来游玩 🏸</div>
 </div>
 <script>
-  var MANIFEST = {"files": [{"chunks": ["Build/WebGL.data.3f303a58.000.b64", "Build/WebGL.data.3f303a58.001.b64", "Build/WebGL.data.3f303a58.002.b64", "Build/WebGL.data.3f303a58.003.b64"], "sha256": "3f303a58f09254a664299536ad466eb22dfe1150bb9a8c51648624419b672408"}, {"chunks": ["Build/WebGL.wasm.9a1f16ca.000.b64", "Build/WebGL.wasm.9a1f16ca.001.b64"], "sha256": "9a1f16ca1089a1362a974d8e4b4ce1ebe615d9d5a646094dd916370fc696551f"}, {"chunks": ["Build/WebGL.framework.js.5dd52436.000.b64"], "sha256": "5dd524364ed6c0fad80e8cb1f2066a7c84bb698f60bcc12a16ff1879ec352ec4"}]};
+  var MANIFEST = {"files": [{"chunks": ["Build/WebGL.data.8483ec64.000.b64", "Build/WebGL.data.8483ec64.001.b64", "Build/WebGL.data.8483ec64.002.b64", "Build/WebGL.data.8483ec64.003.b64"], "sha256": "8483ec64cf31b26f1f6c7191ce078a8fc60dd9ed29c64b003bae34cffc0bf26c"}, {"chunks": ["Build/WebGL.wasm.7a476eb8.000.b64", "Build/WebGL.wasm.7a476eb8.001.b64"], "sha256": "7a476eb8f8cde087628fe67d69fb4d12efb058569b549b6e655720cc3dd5ad31"}, {"chunks": ["Build/WebGL.framework.js.375669de.000.b64"], "sha256": "375669de918958deb8ec9712bae232631a1338f9ad1fa60e6a4c76e9f57edf00"}]};
   var canvas = document.querySelector("#unity-canvas");
   var fill = document.querySelector("#fill");
   var loading = document.querySelector("#loading");
@@ -49,7 +49,7 @@
   MANIFEST.files.forEach(function(f){ totalChunks += f.chunks.length; });
   function fetchChunks(file){
     return Promise.all(file.chunks.map(function(name){
-      return fetch(name + "?v=23", {cache:"no-store"}).then(function(r){
+      return fetch(name + "?v=24", {cache:"no-store"}).then(function(r){
         if(!r.ok) throw new Error(name + " HTTP " + r.status);
         return r.text();
       }).then(function(t){
@@ -72,7 +72,7 @@
       companyName: "Rongxi", productName: "Badminton3D", productVersion: "21"
     };
     var script = document.createElement("script");
-    script.src = "Build/WebGL.loader.js?v=23";
+    script.src = "Build/WebGL.loader.js?v=24";
     script.onload = function(){
       createUnityInstance(canvas, config, function(progress){
         fill.style.width = (60 + progress * 40) + "%";
