@@ -27,14 +27,14 @@
 <div id="wrap">
   <canvas id="unity-canvas" tabindex="-1"></canvas>
   <div id="loading">
-    <div style="font-size:20px;font-weight:600;">羽你同行 · 网页预览版 v32</div>
+    <div style="font-size:20px;font-weight:600;">羽你同行 · 网页预览版 v33</div>
     <div id="bar"><div id="fill"></div></div>
     <div id="tip">正在加载…首次打开约需下载二十几 MB，请用 Wi-Fi。建议横屏全屏游玩。</div>
   </div>
   <div id="rotate">请把手机横过来游玩 🏸</div>
 </div>
 <script>
-  var MANIFEST = {"files": [{"chunks": ["Build/WebGL.data.e7bf7324.000.b64", "Build/WebGL.data.e7bf7324.001.b64", "Build/WebGL.data.e7bf7324.002.b64", "Build/WebGL.data.e7bf7324.003.b64"], "sha256": "e7bf73241406e8af4e4d8d27384a70dd06abf7bb1df97d926889b3c193b7622b"}, {"chunks": ["Build/WebGL.wasm.519d8472.000.b64", "Build/WebGL.wasm.519d8472.001.b64"], "sha256": "519d84724c0bbfc8637305e64b39bc27ffa979df3d6d5dab29f23d5d7039cd34"}, {"chunks": ["Build/WebGL.framework.js.7e088336.000.b64"], "sha256": "7e088336ac3fa60606154b88eaeacb3a3fcc716a6cef79eb13185a67b3ac91fb"}]};
+  var MANIFEST = {"files": [{"chunks": ["Build/WebGL.data.217ec9ef.000.b64", "Build/WebGL.data.217ec9ef.001.b64", "Build/WebGL.data.217ec9ef.002.b64", "Build/WebGL.data.217ec9ef.003.b64"], "sha256": "217ec9efcf58903ceb1d85bc1795beac4fd8f02dc228d81476efd6478e4f252c"}, {"chunks": ["Build/WebGL.wasm.be132ed9.000.b64", "Build/WebGL.wasm.be132ed9.001.b64"], "sha256": "be132ed906c9065523ff35e52cd3f5361ee8d953c199089d82d6ba0c0ae3a750"}, {"chunks": ["Build/WebGL.framework.js.aa056557.000.b64"], "sha256": "aa0565570ae66f5a3decdfeb20a6117a14040697346396add57035f6be9fc49b"}]};
   var canvas = document.querySelector("#unity-canvas");
   var fill = document.querySelector("#fill");
   var loading = document.querySelector("#loading");
@@ -49,7 +49,7 @@
   MANIFEST.files.forEach(function(f){ totalChunks += f.chunks.length; });
   function fetchChunks(file){
     return Promise.all(file.chunks.map(function(name){
-      return fetch(name + "?v=32", {cache:"no-store"}).then(function(r){
+      return fetch(name + "?v=33", {cache:"no-store"}).then(function(r){
         if(!r.ok) throw new Error(name + " HTTP " + r.status);
         return r.text();
       }).then(function(t){
@@ -72,7 +72,7 @@
       companyName: "Rongxi", productName: "羽你同行", productVersion: "30"
     };
     var script = document.createElement("script");
-    script.src = "Build/WebGL.loader.js?v=32";
+    script.src = "Build/WebGL.loader.js?v=33";
     script.onload = function(){
       createUnityInstance(canvas, config, function(progress){
         fill.style.width = (60 + progress * 40) + "%";
