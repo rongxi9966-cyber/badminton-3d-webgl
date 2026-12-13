@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>羽毛球游戏进度 · 轻量版</title>
+<style>
+body{margin:0;padding:14px;background:#f7f5ef;color:#24312b;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;font-size:15px;line-height:1.55}
+.wrap{max-width:680px;margin:0 auto}
+h1{font-size:21px;margin:4px 0 2px}
+.sub{color:#7a857e;font-size:13px;margin-bottom:14px}
+.card{background:#fff;border:1px solid #e3ded2;border-radius:12px;padding:13px 15px;margin:10px 0}
+.tag{display:inline-block;font-size:12px;padding:1px 8px;border-radius:9px;background:#e8f0ea;color:#1d6b4f;margin-left:6px;vertical-align:2px}
+.tag.gold{background:#f5ecd7;color:#8a6d2f}
+.tag.grey{background:#eee;color:#777}
+h2{font-size:16px;margin:0 0 6px}
+p{margin:4px 0}
+ul{margin:4px 0 4px 18px;padding:0}
+li{margin:3px 0}
+.bar{height:7px;background:#ece8dc;border-radius:4px;margin:7px 0 3px}
+.bar i{display:block;height:7px;border-radius:4px;background:#2e8b64}
+.bar i.gold{background:#c9a44c}
+.small{font-size:13px;color:#6d7a71}
+a{color:#1d6b4f}
+.arrow{text-align:center;color:#c9a44c;font-size:15px;margin:2px 0}
+textarea{width:100%;box-sizing:border-box;border:1px solid #d8d2c2;border-radius:8px;padding:9px;font-size:15px;font-family:inherit}
+button{background:#1d6b4f;color:#fff;border:0;border-radius:8px;padding:9px 18px;font-size:15px;margin-top:7px}
+.ok{display:none;color:#1d6b4f;font-size:13px;margin-top:6px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>羽毛球游戏进度</h1>
+<div class="sub">轻量版 · iPod 可打开 · 更新于 2026-12-13 上午 11 点左右 · 皇帝—丞相—大臣</div>
+
+<div class="card">
+<h2>👑 皇帝 Rongxi<span class="tag gold">下旨</span></h2>
+<p>最新命令：</p>
+<ul>
+<li>验收 v22：训练模式、接杀按钮提前、左摇杆瞄准、GOOD 文案修复</li>
+<li>下一批一次性全做完再看，中间不发版：fixed5 换模型、按键位置/大小自定义、网前搏斗、手感蓄力/AI/接杀鱼跃、反手接入</li>
+<li>编码顺序：先把 ZCode 免费额度用完，再用反重力，CodeBuddy 最后备用</li>
+</ul>
+</div>
+<div class="arrow">↓ 圣旨</div>
+
+<div class="card">
+<h2>丞相 小禾<span class="tag">派活 · 验收</span></h2>
+<ul>
+<li>负责：把命令拆成任务书派给大臣，审代码、跑冒烟、打包发布到固定链接</li>
+<li>当前版本：<b>v22 已发布</b>（12-13 09:51，冒烟 159/159），等皇帝验收</li>
+<li>游戏链接：<a href="https://rongxi9966-cyber.github.io/badminton-3d-webgl/?v=22">打开 v22 网页版</a></li>
+<li>卡点：无。下一批做完、冒烟全过后一次发布</li>
+</ul>
+</div>
+<div class="arrow">↓ 派活</div>
+
+<div class="card">
+<h2>任务进度</h2>
+<p><b>v22</b><span class="tag">已完成 · 等验收</span></p>
+<div class="bar"><i style="width:100%"></i></div>
+<p class="small">训练模式（练接杀/练杀球）、接杀按钮改到对面击球瞬间出现、劈杀劈吊改左摇杆选向、GOOD 改为球真过网才报。冒烟 159/159。</p>
+<p style="margin-top:10px"><b>下一批一次性全做</b><span class="tag gold">进行中</span></p>
+<div class="bar"><i class="gold" style="width:25%"></i></div>
+<p class="small">fixed5 换模型 + 按键位置/大小自定义 + 网前搏斗 + 手感蓄力/AI/接杀鱼跃 + 反手接入。10:10 开工，已跑约 50 分钟，预估还需 2–5 小时（估算，以冒烟全过为准）。中间不发版，全完一次发布只验最终版。</p>
+<p style="margin-top:10px"><b>Concat 编译（InstaBox 上重试）</b><span class="tag gold">进行中</span></p>
+<div class="bar"><i class="gold" style="width:40%"></i></div>
+<p class="small">10:35 开工，已跑约 25 分钟，预估还需 20–60 分钟（估算）。之前主云端机内存不够编不过，换大内存机器重试。</p>
+</div>
+
+<div class="card">
+<h2>大臣 ZCode<span class="tag">主力执行</span></h2>
+<ul>
+<li>位置：Altare 辅助机上，已登录智谱账号</li>
+<li>额度：Start Plan 至 12-17，每天 GLM-5.4 300 万 + GLM-5.3-Flash 500 万 tokens，每天重置</li>
+<li>周末 1 亿额度第二轮未领到（如实记录）</li>
+<li>派活顺序：第一位，先用完免费额度</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>大臣 CodeBuddy<span class="tag grey">备用</span></h2>
+<ul>
+<li>状态：最后备用，ZCode 和反重力都不可用时接手</li>
+<li>模型：混元 Hy4 flash 免费额度已用完，已切 DeepSeek</li>
+<li>积分余额：命令行里看不到，不编数字</li>
+<li>已完成：v20 接杀平衡、v21 动作修复等代码</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>大臣 Antigravity 反重力<span class="tag">已恢复</span></h2>
+<ul>
+<li>状态：申诉已通过并重登成功，手机远程监控恢复</li>
+<li>额度：12-13 实测周额度剩 85%、5 小时剩 100%</li>
+<li>派活顺序：第二位，ZCode 免费额度用完后接手；手机监控可用</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>虚拟机 Altare Xiaohe<span class="tag">常开</span></h2>
+<ul>
+<li>配置：荷兰阿姆斯特丹，1.25 核 / 4G 内存 / 15G 硬盘，常开不暂停</li>
+<li>用途：ZCode 在它上面，挂脚本、镜像等轻活</li>
+<li>限制：跑不了 Unity 打包和 Blender 渲染</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>虚拟机 InstaBox xiaohe<span class="tag gold">算力机</span></h2>
+<ul>
+<li>配置：4 核 / 8G 内存 / 20G 持久盘，12-13 刚领</li>
+<li>规则：空闲 30 分钟自动暂停，单次连跑上限 2 小时起、随使用涨到 8 小时</li>
+<li>用途：编译等重活，当前正在重试编译 Concat</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>提建议</h2>
+<form action="https://docs.google.com/forms/d/e/1FAIpQLSc4ihskYUCUxDUJ8Y0eU5q46CUcIR8WAcA7j1u-RG54PcGCDQ/formResponse" method="post" target="suggestFrame" onsubmit="document.getElementById('suggestOk').style.display='block';">
+<textarea name="entry.71c6be17" rows="3" placeholder="写下你的建议"></textarea>
+<button type="submit">提交建议</button>
+<div class="ok" id="suggestOk">已提交，小禾每天早上会看。</div>
+</form>
+<iframe name="suggestFrame" style="display:none"></iframe>
+<p class="small">注：建议框走 Google 表单，学校无 VPN 时可能提交不了，看进度不受影响。</p>
+</div>
+
+<div class="card">
+<h2>和小禾对话</h2>
+<form action="https://docs.google.com/forms/d/e/1FAIpQLSco-wqvt9Q93Fot-CnwbKuSKUlv49-4eSJu5hV2uCzhzcdqCw/formResponse" method="post" target="chatFrame" onsubmit="document.getElementById('chatOk').style.display='block';">
+<textarea name="entry.6c253785" rows="3" placeholder="写给小禾的话"></textarea>
+<button type="submit">发送</button>
+<div class="ok" id="chatOk">已发送，小禾白天约 2 小时内回复到进度页。</div>
+</form>
+<iframe name="chatFrame" style="display:none"></iframe>
+</div>
+
+<p class="small" style="text-align:center">预估时间均为估算区间 · 额度查不到的如实标注 · 不编数字</p>
+</div>
+</body>
+</html>
