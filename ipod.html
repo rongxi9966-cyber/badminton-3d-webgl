@@ -31,17 +31,18 @@ button{background:#1d6b4f;color:#fff;border:0;border-radius:8px;padding:9px 18px
 <body>
 <div class="wrap">
 <h1>羽你同行 · 游戏进度</h1>
-<div class="sub">轻量版 · iPod 可打开 · 更新于 2026-12-14 08:50 早上刷新 · 清晨进化第1轮已发 v34 · 皇帝—丞相—大臣</div>
+<div class="sub">轻量版 · iPod 可打开 · 更新于 2026-12-14 10:10 上午进化第2轮 · 已发 v35 · 皇帝—丞相—大臣</div>
 
 <div class="card">
 <h2>👑 皇帝 Rongxi<span class="tag gold">下旨</span></h2>
 <p>最新命令：</p>
 <ul>
+<li>v35 已发布（冒烟 213/213）：按键自定义防重叠/防进摇杆区——拖键进左下摇杆区或压到别的键上会自动滑开到最近合法位（键间至少留8单位间隙），旧存的非法位置启动自动修正；接杀QTE键默认位微调避让</li>
 <li>v34 已发布（冒烟 212/212）：击球键多指守卫+滑出键外取消蓄力（误放不再出球）；蓄力条全程刻度（半力满=半格、满弓到0.9、过头预警区可见，网前求稳分界0.7格）</li>
 <li>v33 已发布（冒烟 210/210）：主菜单新增选拍——100ZZ（4U 83g 头重超硬中杆，扣杀+4%/移速-1%）与 88D Pro（4U 83g 头重硬中杆，扣杀+1.5%/移速+1%），真实参数交叉验证后映射；落点圈压线判定与落地同口径；AI 队服深蓝对比恢复</li>
 <li>v32 已发布（冒烟 209/209）：网前自动拉近视角（设置「网前拉近」可关）、人物贴图 fixed6 去暗块白斑材质层次；v31 按审核修深色网面队服区分</li>
 <li>v31 已发布（冒烟 208/208）：按自动审核修球网深色半透、双方队服暖/冷区分、看台压黑裁判椅降饱和、地胶拼接纹理；全维度扩审报告已出，选人真模型本周进化推进</li>
-<li>周六验收最新版 ?v=34：多指误触、蓄力条刻度、选拍、网前拉近与球是否看得清</li>
+<li>周六验收最新版 ?v=35：按键自定义拖动避让、多指误触、蓄力条刻度、选拍、网前拉近与球是否看得清</li>
 <li>本周：桃田贤斗（左手）+安赛龙（右手）模型接入，100ZZ/88D Pro 查真实参数做选拍</li>
 <li>周一至周五自主进化：自主核验修 bug 小步迭代，每天最多一版</li>
 <li>编码顺序：先把 ZCode 免费额度用完，再用反重力，CodeBuddy 最后备用</li>
@@ -53,9 +54,9 @@ button{background:#1d6b4f;color:#fff;border:0;border-radius:8px;padding:9px 18px
 <h2>丞相 小禾<span class="tag">派活 · 验收</span></h2>
 <ul>
 <li>负责：把命令拆成任务书派给大臣，审代码、跑冒烟、打包发布到固定链接</li>
-<li>当前版本：<b>羽你同行 v34 已发布</b>（冒烟 212/212）</li>
-<li>游戏链接：<a href="https://rongxi9966-cyber.github.io/badminton-3d-webgl/?v=34">打开 v34 网页版</a></li>
-<li>卡点：InstaBox 链接仍 v22，Altare SSH 出口重置未恢复、每30分钟自动重试；GitHub Pages 与 GitHack 已 v34</li>
+<li>当前版本：<b>羽你同行 v35 已发布</b>（冒烟 213/213）</li>
+<li>游戏链接：<a href="https://rongxi9966-cyber.github.io/badminton-3d-webgl/?v=35">打开 v35 网页版</a></li>
+<li>卡点：InstaBox 链接仍 v22，Altare SSH 出口重置未恢复、每30分钟自动重试；GitHub Pages 已 v35，GitHack 缓存可能滞后</li>
 <li>Unity 许可证：12-14 07:26 巡检自动恢复 Personal Assigned，无需陛下处理</li>
 <li>建议框：12-14 早上已查，无新建议（上一条 Pure Badminton 对标建议已采纳）</li>
 </ul>
@@ -94,13 +95,16 @@ button{background:#1d6b4f;color:#fff;border:0;border-radius:8px;padding:9px 18px
 <p style="margin-top:10px"><b>v34 多指守卫+蓄力条刻度</b><span class="tag">已发布</span></p>
 <div class="bar"><i style="width:100%"></i></div>
 <p class="small">第二指同键按下不重复触发、非主指松手不释放、滑出键外取消蓄力不出球；蓄力条分段刻度后场0.20/0.50/1.90s对应0.25/0.50/0.90格、网前0.35s对应0.70格。冒烟 212/212，链接 ?v=34。卡点：桃田/安赛龙源模型不在云端待源文件；ZCode在Altare因SSH出口重置不可达，本轮agy执行；InstaBox链接仍v22待SSH恢复。</p>
+<p style="margin-top:10px"><b>v35 按键布局防呆</b><span class="tag">已发布</span></p>
+<div class="bar"><i style="width:100%"></i></div>
+<p class="small">自定义按键拖进摇杆区（左45%×下78%）或与他键间距不足8单位时自动推出到最近合法位，放大按键与旧存档位置同样自动修正，合法位置精确落点不变。冒烟 213/213，链接 ?v=35。卡点：桃田/安赛龙源模型不在云端待源文件；ZCode在Altare因SSH出口重置不可达，本轮agy执行；InstaBox链接仍v22待SSH恢复；本轮Unity许可证掉线两次均自动恢复。</p>
 <p style="margin-top:10px"><b>本周排期</b><span class="tag gold">排队</span></p>
 <div class="bar"><i class="gold" style="width:5%"></i></div>
 <p class="small">桃田贤斗（左手）+安赛龙（右手）模型接入三人可选；天斧100ZZ/88D Pro 查真实参数映射数值做选拍。周一至周五自主进化运行，每天朝堂+iPod 三链接汇报。</p>
 </div>
 <p style="margin-top:10px"><b>下一轮自主进化</b><span class="tag gold">排队</span></p>
 <div class="bar"><i class="gold" style="width:10%"></i></div>
-<p class="small">今天约 09:49 上午第2轮候选：按键自定义防重叠/防进摇杆区，或 QTE 圆环真实剩余映射。尚未开工，已跑 0 分钟；开工后预估约 15–60 分钟一小版（估算区间，以冒烟全过为准）。v34 清晨轮约 07:34–07:47 完成。</p>
+<p class="small">今天约 15:16 下午第3轮候选：QTE 圆环真实剩余映射（审核🟡#13）或时机双弧够不着不变金（🟡#12）。尚未开工；开工后预估约 15–60 分钟一小版（估算区间，以冒烟全过为准）。v35 上午轮约 09:49–10:10 完成（中途虚拟机重启+许可证掉线自动恢复）。</p>
 </div>
 
 <div class="card">
