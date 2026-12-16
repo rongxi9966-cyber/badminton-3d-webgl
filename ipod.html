@@ -31,12 +31,13 @@ button{background:#1d6b4f;color:#fff;border:0;border-radius:8px;padding:9px 18px
 <body>
 <div class="wrap">
 <h1>羽你同行 · 游戏进度</h1>
-<div class="sub">轻量版 · iPod 可打开 · 更新于 2026-12-16 08:50 晨间刷新 · 已发 v42（清晨第1轮 07:34 发布） · 皇帝—丞相—大臣</div>
+<div class="sub">轻量版 · iPod 可打开 · 更新于 2026-12-16 09:49 上午第2轮 · 已发 v43（本轮发布） · 皇帝—丞相—大臣</div>
 
 <div class="card">
 <h2>👑 皇帝 Rongxi<span class="tag gold">下旨</span></h2>
 <p>最新命令：</p>
 <ul>
+<li>v43 已发布（冒烟 221/221）：击球按键按下加 12ms 轻震，与扣杀 30ms 震分层，受设置里震动开关控制，自定义布局拖动与多指重复按下不触发；本轮 Altare SSH 被重置、ZCode 派不了活，由丞相直接改</li>
 <li>v42 已发布（冒烟 220/220）：影子叙事统一——主方向光由斜射（6.5,14,4.5）改为近垂直（3.5,14,2.5）、影强降到0.55，不再拉长影与脚下接触影叠成双重影子，顶灯聚光下以脚下接触影为主；本轮代码由 ZCode 执行（免费额度优先，12-17 15:59 到期）</li>
 <li>v41 已发布（冒烟 219/219）：球影加深——高球时地面球影透明度下限 0.12→0.18（球高0米0.35不变、3米以上0.18），深灰地胶上影子更看得清，判断球高更跟手；本轮代码由 ZCode 经新打通的无头派活通道执行（免费额度优先）</li>
 <li>v40 已发布（冒烟 218/218）：发球文案对齐+消除漂浮球——高远发球播的是反手偷后场动作，按钮与出球文案由「正手发高远」改为「反手发后场」（字体子集缺「偷」字故用此名）；等待发球时球在手边轻微呼吸起伏（±3厘米），挥拍0.6秒内球随引拍下沉约5厘米再升到击球点，不再悬空静止</li>
@@ -61,9 +62,9 @@ button{background:#1d6b4f;color:#fff;border:0;border-radius:8px;padding:9px 18px
 <h2>丞相 小禾<span class="tag">派活 · 验收</span></h2>
 <ul>
 <li>负责：把命令拆成任务书派给大臣，审代码、跑冒烟、打包发布到固定链接</li>
-<li>当前版本：<b>羽你同行 v42 已发布</b>（冒烟 220/220）</li>
-<li>游戏链接：<a href="https://rongxi9966-cyber.github.io/badminton-3d-webgl/?v=42">打开 v42 网页版</a></li>
-<li>卡点：桃田/安赛龙真模型源文件不在云端，选人仍是林丹模型；GitHack 缓存滞后（以实测为准），GitHub Pages / InstaBox 已是 v42，学校优先后两个</li>
+<li>当前版本：<b>羽你同行 v43 已发布</b>（冒烟 221/221）</li>
+<li>游戏链接：<a href="https://rongxi9966-cyber.github.io/badminton-3d-webgl/?v=43">打开 v43 网页版</a></li>
+<li>卡点：桃田/安赛龙真模型源文件不在云端，选人仍是林丹模型；GitHack 缓存滞后（以实测为准），GitHub Pages 已是 v43、InstaBox 待同步核对，学校优先后两个</li>
 <li>Unity 许可证：12-16 08:26 巡检掉线已自动重登恢复 Personal Assigned，无需陛下处理</li>
 <li>建议框：12-16 早上已查，无新建议（上一条 Pure Badminton 对标建议已采纳）</li>
 </ul>
@@ -123,6 +124,8 @@ button{background:#1d6b4f;color:#fff;border:0;border-radius:8px;padding:9px 18px
 <p style="margin-top:10px"><b>v41 球影加深</b><span class="tag">已发布</span></p>
 <div class="bar"><i style="width:100%"></i></div>
 <p class="small">球影 alpha 下限 0.12→0.18（ComputeBallShadowAlpha 纯函数，高度夹紧0–3米），高球影子在深灰地胶上更清楚。冒烟 219/219，链接 ?v=41。本轮 ZCode 无头派活通道首次实战（文件同步 Altare、逐文件审批放行、取回验收），免费额度优先。卡点：桃田/安赛龙源模型不在云端待源文件。</p>
+<p style="margin-top:10px"><b>v43 按键按下轻震</b><span class="tag">已发布</span></p>
+<p class="small">击球按键按下 12ms 轻震（审核⚪按键反馈项），与扣杀 30ms 分层，受震动开关控制，自定义模式与多指重复按下不触发。冒烟 221/221（新增 v43.buttonTapHaptic），链接 ?v=43。本轮 ZCode 通道 SSH 被重置，丞相直接改。卡点：桃田/安赛龙源模型不在云端待源文件。</p>
 <p style="margin-top:10px"><b>v42 影子叙事统一</b><span class="tag">已发布</span></p>
 <div class="bar"><i style="width:100%"></i></div>
 <p class="small">主方向光位置 (6.5,14,4.5)→(3.5,14,2.5) 近垂直（水平偏移比0.56→0.31）、shadowStrength=0.55 调淡，长影不再与脚下接触影叠加。冒烟 220/220（新增 v42.shadowNarrative），链接 ?v=42。本轮 ZCode 执行。卡点：桃田/安赛龙源模型不在云端待源文件。</p>
@@ -132,7 +135,7 @@ button{background:#1d6b4f;color:#fff;border:0;border-radius:8px;padding:9px 18px
 </div>
 <p style="margin-top:10px"><b>下一轮自主进化</b><span class="tag gold">排队</span></p>
 <div class="bar"><i class="gold" style="width:10%"></i></div>
-<p class="small">今天 12-16 四轮候选：审核剩余项（广告板图标差异、落点圈提前显示、按键按下轻震等）；ZCode 额度 12-17 15:59 到期前优先派模型/UI 包。每轮预估约 15–60 分钟一小版（估算区间，以冒烟全过为准）。今日已发 v42 清晨第1轮。</p>
+<p class="small">今天 12-16 后续轮候选：审核剩余项（广告板图标差异、落点圈提前显示等）；ZCode 额度 12-17 15:59 到期前优先派模型/UI 包。每轮预估约 15–60 分钟一小版（估算区间，以冒烟全过为准）。今日已发 v42 清晨第1轮、v43 上午第2轮。</p>
 </div>
 
 <div class="card">
@@ -178,7 +181,7 @@ button{background:#1d6b4f;color:#fff;border:0;border-radius:8px;padding:9px 18px
 <ul>
 <li>配置：4 核 / 8G 内存 / 20G 持久盘，12-13 刚领</li>
 <li>规则：空闲 30 分钟自动暂停，单次连跑上限 2 小时起、随使用涨到 8 小时</li>
-<li>用途：编译等重活；Concat 已编译成功。进度链接版已同步 v42（与 GitHub Pages 一致），GitHack 缓存滞后，学校优先用 GitHub Pages / InstaBox</li>
+<li>用途：编译等重活；Concat 已编译成功。进度链接版同步以实测为准，GitHack 缓存滞后，学校优先用 GitHub Pages / InstaBox</li>
 </ul>
 </div>
 
