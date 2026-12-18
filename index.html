@@ -27,14 +27,14 @@
 <div id="wrap">
   <canvas id="unity-canvas" tabindex="-1"></canvas>
   <div id="loading">
-    <div style="font-size:20px;font-weight:600;">羽你同行 · 网页预览版 v57</div>
+    <div style="font-size:20px;font-weight:600;">羽你同行 · 网页预览版 v58</div>
     <div id="bar"><div id="fill"></div></div>
     <div id="tip">正在加载…首次打开约需下载二十几 MB，请用 Wi-Fi。建议横屏全屏游玩。</div>
   </div>
   <div id="rotate">请把手机横过来游玩 🏸</div>
 </div>
 <script>
-  var MANIFEST = {"files": [{"chunks": ["Build/WebGL.data.ad566c11.000.b64", "Build/WebGL.data.ad566c11.001.b64", "Build/WebGL.data.ad566c11.002.b64", "Build/WebGL.data.ad566c11.003.b64", "Build/WebGL.data.ad566c11.004.b64", "Build/WebGL.data.ad566c11.005.b64", "Build/WebGL.data.ad566c11.006.b64"], "sha256": "ad566c11a08114bb0daa25dc781bcba2fc52c841098f65be16f4e8260dca6056"}, {"chunks": ["Build/WebGL.wasm.54402c64.000.b64", "Build/WebGL.wasm.54402c64.001.b64"], "sha256": "54402c641538526b71024bbf303a6181fb698e51d669b1709309f5bd2727227a"}, {"chunks": ["Build/WebGL.framework.js.0c155589.000.b64"], "sha256": "0c155589346d82bd8c9b385a5f8cd227258ae0c107da7b6d0ed6ae02448e650e"}]};
+  var MANIFEST = {"files": [{"chunks": ["Build/WebGL.data.2d56e8ab.000.b64", "Build/WebGL.data.2d56e8ab.001.b64", "Build/WebGL.data.2d56e8ab.002.b64", "Build/WebGL.data.2d56e8ab.003.b64", "Build/WebGL.data.2d56e8ab.004.b64", "Build/WebGL.data.2d56e8ab.005.b64", "Build/WebGL.data.2d56e8ab.006.b64", "Build/WebGL.data.2d56e8ab.007.b64"], "sha256": "2d56e8ab575b1af74d70032f8251dea5cdff7d3bcd0764e4fc503d00489e9a40"}, {"chunks": ["Build/WebGL.wasm.4434bffc.000.b64", "Build/WebGL.wasm.4434bffc.001.b64"], "sha256": "4434bffc075e5c6f25852dd68942f011567d2e4d4440b0f146c81a77baeab648"}, {"chunks": ["Build/WebGL.framework.js.0c155589.000.b64"], "sha256": "0c155589346d82bd8c9b385a5f8cd227258ae0c107da7b6d0ed6ae02448e650e"}]};
   var canvas = document.querySelector("#unity-canvas");
   var fill = document.querySelector("#fill");
   var loading = document.querySelector("#loading");
@@ -49,7 +49,7 @@
   MANIFEST.files.forEach(function(f){ totalChunks += f.chunks.length; });
   function fetchChunks(file){
     return Promise.all(file.chunks.map(function(name){
-      return fetch(name + "?v=57", {cache:"no-store"}).then(function(r){
+      return fetch(name + "?v=58", {cache:"no-store"}).then(function(r){
         if(!r.ok) throw new Error(name + " HTTP " + r.status);
         return r.text();
       }).then(function(t){
@@ -69,10 +69,10 @@
     var config = {
       dataUrl: urls[0], codeUrl: urls[1], frameworkUrl: urls[2],
       streamingAssetsUrl: "StreamingAssets",
-      companyName: "Rongxi", productName: "羽你同行", productVersion: "57"
+      companyName: "Rongxi", productName: "羽你同行", productVersion: "58"
     };
     var script = document.createElement("script");
-    script.src = "Build/WebGL.loader.js?v=57";
+    script.src = "Build/WebGL.loader.js?v=58";
     script.onload = function(){
       createUnityInstance(canvas, config, function(progress){
         fill.style.width = (60 + progress * 40) + "%";
