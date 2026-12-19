@@ -6,7 +6,7 @@
 <meta http-equiv="Pragma" content="no-cache">
 <meta http-equiv="Expires" content="0">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
-<title>羽你同行 v89</title>
+<title>羽你同行 v90</title>
 <style>
   html,body{margin:0;padding:0;width:100%;height:100%;overflow:hidden;background:#0b1e2d;
     font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;
@@ -27,7 +27,7 @@
 <div id="wrap">
   <canvas id="unity-canvas" tabindex="-1"></canvas>
   <div id="loading">
-    <div style="font-size:20px;font-weight:600;">羽你同行 · 网页预览版 v89</div>
+    <div style="font-size:20px;font-weight:600;">羽你同行 · 网页预览版 v90</div>
     <div id="bar"><div id="fill"></div></div>
     <div id="tip">正在加载…首次打开约需下载二十几 MB，请用 Wi-Fi。建议横屏全屏游玩。</div>
   </div>
@@ -35,10 +35,10 @@
 </div>
 <script>
   // v60: stale bookmark self-heal. If the URL says ?v=31 but this page is
-  // v89, reload once under ?v=89 (uncached index), so the
+  // v90, reload once under ?v=90 (uncached index), so the
   // address bar and the running build can never disagree again.
   (function(){
-    var want = "89";
+    var want = "90";
     var m = /[?&]v=(\d+)/.exec(location.search);
     if (m && m[1] !== want) {
       var tries = 0;
@@ -51,7 +51,7 @@
     }
     try { sessionStorage.removeItem("vfix"); } catch(e) {}
   })();
-  var MANIFEST = {"files": [{"chunks": ["Build/WebGL.data.eccfa540.000.b64", "Build/WebGL.data.eccfa540.001.b64", "Build/WebGL.data.eccfa540.002.b64", "Build/WebGL.data.eccfa540.003.b64", "Build/WebGL.data.eccfa540.004.b64", "Build/WebGL.data.eccfa540.005.b64", "Build/WebGL.data.eccfa540.006.b64"], "sha256": "eccfa540a949ea838d0993c53c397f26edd580c7e9ad94d6c8af6ab8e9789794"}, {"chunks": ["Build/WebGL.wasm.505b2574.000.b64", "Build/WebGL.wasm.505b2574.001.b64"], "sha256": "505b25745e6b1331ae190b14e72717f8382287a815757bd28d21701f3b26ba5c"}, {"chunks": ["Build/WebGL.framework.js.3bf0245c.000.b64"], "sha256": "3bf0245ca213928d902bb4b1fe4293fd927a9856ae836ae2fcd79a1182f190d6"}]};
+  var MANIFEST = {"files": [{"chunks": ["Build/WebGL.data.68eb41a6.000.b64", "Build/WebGL.data.68eb41a6.001.b64", "Build/WebGL.data.68eb41a6.002.b64", "Build/WebGL.data.68eb41a6.003.b64", "Build/WebGL.data.68eb41a6.004.b64", "Build/WebGL.data.68eb41a6.005.b64", "Build/WebGL.data.68eb41a6.006.b64"], "sha256": "68eb41a63aaee4f46fd4dc7e4356ad7d875212345ec99a48c45350b9f854442e"}, {"chunks": ["Build/WebGL.wasm.c9f5d80f.000.b64", "Build/WebGL.wasm.c9f5d80f.001.b64"], "sha256": "c9f5d80fedf4f00e64057885c670227072c70ac34af6bf696fed968addf3b451"}, {"chunks": ["Build/WebGL.framework.js.e977b7df.000.b64"], "sha256": "e977b7df0bedd994e6624fff224d01be07cc5ecbfbd1f21c26afa3ea67b7acd8"}]};
   var canvas = document.querySelector("#unity-canvas");
   var fill = document.querySelector("#fill");
   var loading = document.querySelector("#loading");
@@ -66,7 +66,7 @@
   MANIFEST.files.forEach(function(f){ totalChunks += f.chunks.length; });
   function fetchChunks(file){
     return Promise.all(file.chunks.map(function(name){
-      return fetch(name + "?v=89", {cache:"no-store"}).then(function(r){
+      return fetch(name + "?v=90", {cache:"no-store"}).then(function(r){
         if(!r.ok) throw new Error(name + " HTTP " + r.status);
         return r.text();
       }).then(function(t){
@@ -86,10 +86,10 @@
     var config = {
       dataUrl: urls[0], codeUrl: urls[1], frameworkUrl: urls[2],
       streamingAssetsUrl: "StreamingAssets",
-      companyName: "Rongxi", productName: "羽你同行", productVersion: "89"
+      companyName: "Rongxi", productName: "羽你同行", productVersion: "90"
     };
     var script = document.createElement("script");
-    script.src = "Build/WebGL.loader.js?v=89";
+    script.src = "Build/WebGL.loader.js?v=90";
     script.onload = function(){
       createUnityInstance(canvas, config, function(progress){
         fill.style.width = (60 + progress * 40) + "%";
