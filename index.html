@@ -6,7 +6,7 @@
 <meta http-equiv="Pragma" content="no-cache">
 <meta http-equiv="Expires" content="0">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
-<title>羽你同行 v103</title>
+<title>羽你同行 v104</title>
 <style>
   html,body{margin:0;padding:0;width:100%;height:100%;overflow:hidden;background:#0b1e2d;
     font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;
@@ -27,7 +27,7 @@
 <div id="wrap">
   <canvas id="unity-canvas" tabindex="-1"></canvas>
   <div id="loading">
-    <div style="font-size:20px;font-weight:600;">羽你同行 · 网页预览版 v103</div>
+    <div style="font-size:20px;font-weight:600;">羽你同行 · 网页预览版 v104</div>
     <div id="bar"><div id="fill"></div></div>
     <div id="tip">正在加载…首次打开约需下载二十几 MB，请用 Wi-Fi。建议横屏全屏游玩。</div>
   </div>
@@ -35,10 +35,10 @@
 </div>
 <script>
   // v60: stale bookmark self-heal. If the URL says ?v=31 but this page is
-  // v103, reload once under ?v=103 (uncached index), so the
+  // v104, reload once under ?v=104 (uncached index), so the
   // address bar and the running build can never disagree again.
   (function(){
-    var want = "103";
+    var want = "104";
     var m = /[?&]v=(\d+)/.exec(location.search);
     if (m && m[1] !== want) {
       var tries = 0;
@@ -51,7 +51,7 @@
     }
     try { sessionStorage.removeItem("vfix"); } catch(e) {}
   })();
-  var MANIFEST = {"files": [{"chunks": ["Build/WebGL.data.91b0ab0b.000.b64", "Build/WebGL.data.91b0ab0b.001.b64", "Build/WebGL.data.91b0ab0b.002.b64", "Build/WebGL.data.91b0ab0b.003.b64", "Build/WebGL.data.91b0ab0b.004.b64", "Build/WebGL.data.91b0ab0b.005.b64", "Build/WebGL.data.91b0ab0b.006.b64", "Build/WebGL.data.91b0ab0b.007.b64", "Build/WebGL.data.91b0ab0b.008.b64"], "sha256": "91b0ab0b52258d97d9f07046b58f2b497917a82c6b67c9ab65b202ca4cfbc330"}, {"chunks": ["Build/WebGL.wasm.5a9a9747.000.b64", "Build/WebGL.wasm.5a9a9747.001.b64"], "sha256": "5a9a9747260f9d155d31c7b65a27ff1afd625cac508bee9a7f2702a1aec2d068"}, {"chunks": ["Build/WebGL.framework.js.1967cc14.000.b64"], "sha256": "1967cc14c743f87aa2b93bcf8b2eadd26f045a5794c929c05eb25d524dfdc602"}]};
+  var MANIFEST = {"files": [{"chunks": ["Build/WebGL.data.189ade40.000.b64", "Build/WebGL.data.189ade40.001.b64", "Build/WebGL.data.189ade40.002.b64", "Build/WebGL.data.189ade40.003.b64", "Build/WebGL.data.189ade40.004.b64", "Build/WebGL.data.189ade40.005.b64", "Build/WebGL.data.189ade40.006.b64", "Build/WebGL.data.189ade40.007.b64", "Build/WebGL.data.189ade40.008.b64"], "sha256": "189ade40fc5c4b0cfa77ead09a04b9197d4a73a5de874f5dd74afd3759658c98"}, {"chunks": ["Build/WebGL.wasm.575a2d6a.000.b64", "Build/WebGL.wasm.575a2d6a.001.b64"], "sha256": "575a2d6a19b80d1351480ce3bdb77528d4a8670b90d99e35ffde0230b163dac7"}, {"chunks": ["Build/WebGL.framework.js.4cdafe20.000.b64"], "sha256": "4cdafe209581934e04d0d656448c2dd7506657be81cc0b9911db16bfc18d0423"}]};
   var canvas = document.querySelector("#unity-canvas");
   var fill = document.querySelector("#fill");
   var loading = document.querySelector("#loading");
@@ -66,7 +66,7 @@
   MANIFEST.files.forEach(function(f){ totalChunks += f.chunks.length; });
   function fetchChunks(file){
     return Promise.all(file.chunks.map(function(name){
-      return fetch(name + "?v=103", {cache:"no-store"}).then(function(r){
+      return fetch(name + "?v=104", {cache:"no-store"}).then(function(r){
         if(!r.ok) throw new Error(name + " HTTP " + r.status);
         return r.text();
       }).then(function(t){
@@ -86,10 +86,10 @@
     var config = {
       dataUrl: urls[0], codeUrl: urls[1], frameworkUrl: urls[2],
       streamingAssetsUrl: "StreamingAssets",
-      companyName: "Rongxi", productName: "羽你同行", productVersion: "103"
+      companyName: "Rongxi", productName: "羽你同行", productVersion: "104"
     };
     var script = document.createElement("script");
-    script.src = "Build/WebGL.loader.js?v=103";
+    script.src = "Build/WebGL.loader.js?v=104";
     script.onload = function(){
       createUnityInstance(canvas, config, function(progress){
         fill.style.width = (60 + progress * 40) + "%";
