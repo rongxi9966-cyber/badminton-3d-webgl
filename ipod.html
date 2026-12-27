@@ -31,13 +31,14 @@ button{background:#1d6b4f;color:#fff;border:0;border-radius:8px;padding:9px 18px
 <body>
 <div class="wrap">
 <h1>羽你同行 · 游戏进度</h1>
-<div class="sub">轻量版 · iPod 可打开 · 更新于 2026-12-27 上午 · 线上 v150 · 皇帝—丞相—大臣</div>
+<div class="sub">轻量版 · iPod 可打开 · 更新于 2026-12-27 14:07 · 线上 v150（404 已修复） · 皇帝—丞相—大臣</div>
 
 <div class="card">
 <h2>👑 皇帝 Rongxi<span class="tag gold">下旨</span></h2>
 <p>最新命令：</p>
 <ul>
-<li>v150 已发布（冒烟 518/518）：李宗伟模型 v25 定版（agy 处理右脚/四肢/衣服碎片）替换上线。游戏链接 ?v=150</li>
+<li>v150：李宗伟模型定版替换上线，加载 404 已补分片修复、17 文件全 200。正式角色新动作未接入，仍 candidate 审核中。游戏链接 ?v=150</li>
+<li>本周：陛下周四 12-31 下午回，强度自适应不死守 6 轮，队列自动接力必须完成；FlowHMR 为动作提取主体，GVHMR 只补腾空。</li>
 <li>v149：李梓嘉/石宇奇/李宗伟三位新球员真模型接入选人，合计六人可选</li>
 <li>12-27 晨间：线上仍 v148（冒烟 517/517，场边骨架人偶动作预览，正式角色动作未替换）；凌晨动作三线推进：205 条全有候选（时长/loop 205/205），P0 22 条 candidate 16、needs_review 6（跳杀未过），代表视频已发陛下审核待回复；18 条代表动作待陛下命名审核</li>
 <li>新球员：李梓嘉/石宇奇/李宗伟已于 v149 接入选人（混元今日免费次数剩 1 次）</li>
@@ -167,16 +168,15 @@ button{background:#1d6b4f;color:#fff;border:0;border-radius:8px;padding:9px 18px
 <div class="arrow">↓ 圣旨</div>
 
 <div class="card">
-<h2>丞相 小禾<span class="tag">派活 · 验收</span></h2>
+<h2>丞相 小禾<span class="tag">派活 · 验收 · 本周总调度</span></h2>
 <ul>
-<li>负责：把命令拆成任务书派给大臣，审代码、跑冒烟、打包发布到固定链接</li>
-<li>当前版本：<b>羽你同行 v150 已发布</b>（冒烟 518/518；李宗伟 v16 定版上线，真机验收与 46 动作逐个审核仍待陛下）</li>
+<li>正在做：本周队列总调度与验收，今日收尾后自动接下一个；v150 404 已修复核对全 200。</li>
+<li>做到哪步：待机/垫步已过审锁定；反手 v9、网前/跳杀 v6、s03 跳杀手腕修均为 candidate，未接入正式角色。</li>
+<li>卡在哪：动作审核门——未过审不接入；随挥位置怪，待 agy/DeepSeek 修；李梓嘉权重回归待修。</li>
+<li>下一步：P0 剩余动作逐个审修→FlowHMR A 级提取→205 视觉审核→步伐腿驱动→林丹碎片→Pure 规格落地。</li>
+<li>跑多久：本周至周四 12-31 下午陛下回前队列做完，强度自适应（落后加轮并行、提前减轮）。</li>
+<li>额度：丞相无独立额度；工人额度见下方各卡，均为实测标时间，查不到如实写。</li>
 <li>游戏链接：<a href="https://rongxi9966-cyber.github.io/badminton-3d-webgl/?v=150">打开 v150 网页版</a></li>
-<li>卡点：46动作签核 0/46 待陛下逐个审核（昨夜 ZCode 烧额度产出 46动作修复/腿驱动步伐V2 等隔离候选包，未接入）；真机验收待陛下（帧率落档/跳杀观感/林丹放大/网前）；音效等陛下真实录音；GitHack 缓存滞后（12-26 08:50 实测仍 v140/58026B，未同步），学校优先 GitHub Pages / InstaBox；朝堂公开链接待发布确认</li>
-<li>Unity 许可证：12-26 06:26 巡检已自动恢复（Personal Assigned），无需陛下处理</li>
-<li>建议框：12-26 08:50 已查，无新建议（上一条 Pure Badminton 对标建议已采纳并按 P1-P8 推进中）</li>
-<li>额度：ZCode 已烧完（12-21 到期）；反重力周剩 99%、5 小时剩 100%（12-24 09:26 实测，今日未复测）</li>
-<li>今日计划：真机试 v150 李宗伟修复版与六人选人；审18条代表条</li>
 </ul>
 </div>
 <div class="arrow">↓ 派活</div>
@@ -249,49 +249,109 @@ button{background:#1d6b4f;color:#fff;border:0;border-radius:8px;padding:9px 18px
 </div>
 
 <div class="card">
-<h2>大臣 ZCode<span class="tag grey">额度已烧完</span></h2>
+<h2>工人详情（2026-12-27 14:07 同步）</h2>
+<p class="small">每人：正在做什么 / 做到哪步 / 卡在哪 / 下一步 / 跑多久 / 额度实测（标时间）。奏折只写版本一两句，详情在此。</p>
+</div>
+
+<div class="card">
+<h2>① 反重力 agy<span class="tag">主力 · 烧临期额度中</span></h2>
 <ul>
-<li>位置：Altare Dallas 机上，已登录智谱账号 tvdyr104；无头派活通道已打通</li>
-<li>额度：1 亿 GLM-5.4 已于 12-20 22:28 全部烧完（界面明示 quota used up，到期前无作废），产出隔离候选包待审核；当前无可用额度</li>
-<li>状态：额度已烧完暂退场；有新免费额度时按临期先烧原则插回队首</li>
-<li>派活顺序（12-26 定版）：①反重力 agy ②国际版 DeepSeek ③国内版 CodeBuddy</li>
+<li>正在做：s03 跳杀随挥回收修复 + 重置前排满高价值动作/模型审核任务。</li>
+<li>做到哪步：跳杀/网前 v6、反手多轮、李宗伟定版已交付 candidate/上线；随挥修进行中。</li>
+<li>卡在哪：手腕内旋与随挥观感未过陛下审；一次一个进程、调前 usage 哨兵。</li>
+<li>下一步：随挥交付自审→P0 needs_review 逐个修→205 视觉审核。</li>
+<li>跑多久：本轮烧到今日 15:38 周额度重置前汇报产出。</li>
+<li>额度实测：12:16 截图 5 小时剩 40.8%（14:24 重置）、周剩 50.3%（15:38 重置）；约 12:58 报告 5 小时剩约 22%、周剩约 48%，此后未复测不冒充现在。</li>
 </ul>
 </div>
 
 <div class="card">
-<h2>大臣 CodeBuddy<span class="tag">国际版第二顺位 · 国内版备用</span></h2>
+<h2>② Capy GLM-5.3-Flash<span class="tag">免费版 · 待派并行</span></h2>
 <ul>
-<li>国际版：已装 Altare Dallas 并 GitHub 登录，DeepSeek-V4.1-Flash 实测 credit 0、总费用 0、350 积分未动（12-26 00:07），另有按日重置的模型用量上限</li>
-<li>国内版：最后备用；混元 Hy4 flash 免费额度已用完，已切 DeepSeek；积分余额命令行看不到，不编数字</li>
-<li>已完成：v20 接杀平衡、v21 动作修复等代码</li>
+<li>正在做：待派并行小任务/代码审查分流，不闲置原则下接下一批。</li>
+<li>做到哪步：12-27 凌晨真任务实测交活，云端浏览器派活跑 Altare-Dallas 通道已通。</li>
+<li>卡在哪：只能云端浏览器网页新建线程，手机浏览器中国出口会被地区拦；无零数据保留，密钥私密不喂。</li>
+<li>下一步：接 P0/205 分包并行审核修复。</li>
+<li>跑多久：单任务分钟级（实测真任务 33 秒交活为测试口径，不保证每单）。</li>
+<li>额度实测：12-27 凌晨实测免费不限量；每月 100 代码审查积分（注册口径）。</li>
 </ul>
 </div>
 
 <div class="card">
-<h2>大臣 Antigravity 反重力<span class="tag">主力执行</span></h2>
+<h2>③ freecode<span class="tag">免费 · 网页派活</span></h2>
 <ul>
-<li>状态：已迁 Dallas 重登，生成实测成功（欧盟拦截解除），mgy 1.3.7 手机会话已通</li>
-<li>额度：反重力周额度剩 99%、5 小时剩 100%（12-24 09:26 实测，今日未复测）；ZCode 额度已烧完；Kaggle 每周 GPU 30 小时（12-19 实测耗52分钟，本周剩余查不到）</li>
-<li>派活顺序（12-27 定版）：①反重力 agy 主力 ②Capy GLM-5.3-Flash 免费版 ③国际版 DeepSeek ④国内版 CodeBuddy；ZCode 有新额度再插队首</li>
+<li>正在做：待派并行任务分流。</li>
+<li>做到哪步：12-27 实测真任务跑通，DeepSeek 4.1 Flash + Muse Ember 1.1 可用。</li>
+<li>卡在哪：无公开 API 只能网页派活；登录态在陛下手机浏览器，云端登录不稳。</li>
+<li>下一步：适合独立分析/审查类分包时启用。</li>
+<li>跑多久：按单任务计，24 小时额度窗口首请求开启。</li>
+<li>额度实测：12-27 真任务耗 19.3 万 tokens 后额度仍显示 100%，推算每日至少 2000 万起（推算非官方数）。</li>
 </ul>
 </div>
 
 <div class="card">
-<h2>虚拟机 Altare Xiaohe<span class="tag">常开 · Dallas</span></h2>
+<h2>④ WorkBuddy 国际版 DeepSeek<span class="tag">独立审查 · 0 扣分</span></h2>
 <ul>
-<li>配置：美国 Dallas，1.25 核 / 4G 内存 / 15G 硬盘，常开不暂停；Multigravity 网关运行中</li>
-<li>用途：ZCode、网关 mgy+agy、InstaBox CLI 登录态都在它上面</li>
-<li>12-19 晚已迁 Dallas 完成（荷兰机已删），ZCode/agy/InstaBox 均已恢复</li>
-<li>限制：跑不了 Unity 打包和 Blender 渲染</li>
+<li>正在做：动作参数独立对照审查（反手/跳杀等已多轮共识核对），随挥修备选执行。</li>
+<li>做到哪步：Altare 上 codebuddy 通道通，DeepSeek-V4.1-Flash 实测真 0 扣分。</li>
+<li>卡在哪：中文提示词须写文件 scp 喂入；调用失败先查 /etc/hosts 钉 IP。</li>
+<li>下一步：与 agy 并行审 P0/205，分歧交陛下裁决。</li>
+<li>跑多久：按单任务分钟级，本周随队列走。</li>
+<li>额度实测：12-26 实测 0 扣分、350 积分未动（新人 250 至 2027-01-02 + 套餐 100）。</li>
 </ul>
 </div>
 
 <div class="card">
-<h2>虚拟机 InstaBox xiaohe<span class="tag gold">算力机</span></h2>
+<h2>⑤ 国内版 CodeBuddy<span class="tag grey">最后备用</span></h2>
 <ul>
-<li>配置：4 核 / 8G 内存 / 20G 持久盘，12-13 刚领</li>
-<li>规则：空闲 30 分钟自动暂停，单次连跑上限 2 小时起、随使用涨到 8 小时</li>
-<li>用途：编译等重活；Concat 已编译成功。进度页 12-26 08:50 实测含 v145、与源文件一致；闲置暂停打开可唤醒，学校优先 GitHub Pages</li>
+<li>正在做：备用待命，前四顺位不可用时启用。</li>
+<li>做到哪步：主 VM 已登录可用，历史代码任务已交付。</li>
+<li>卡在哪：积分余额不可见；官方禁脚本刷签到，不自动领。</li>
+<li>下一步：仅降级时接活。</li>
+<li>跑多久：按需。</li>
+<li>额度实测：查不到（余额不可见），不编数字。</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>FlowHMR 动捕<span class="tag">动作提取主体</span></h2>
+<ul>
+<li>正在做：A 级片段动作提取，s03 跳杀已拼合渲染 candidate。</li>
+<li>做到哪步：上身/腿部细节陛下实测优于 GVHMR，已定为主体；s03 手腕接触修完，随挥待修。</li>
+<li>卡在哪：HF ZeroGPU 匿名额度超限，wide-07 等片段需登录态重试；压腾空、肩髋分离小需语义增强。</li>
+<li>下一步：A 级动作逐条提取→真模型渲染自审→陛下周四审代表队列。</li>
+<li>跑多久：本周队列内逐条推进。</li>
+<li>额度实测：HF 账号 RongX666 ZeroGPU 免费，当前剩余额度查不到。</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>GVHMR / Kaggle GPU<span class="tag">只补腾空</span></h2>
+<ul>
+<li>正在做：已完成跳杀 237 帧提取，只借腾空高度/root 曲线，不取姿态。</li>
+<li>做到哪步：骨长稳定、真腾空数据已交付并拼合验证。</li>
+<li>卡在哪：非商用许可仅内部预览；Kaggle 会话不用须关停防耗额度。</li>
+<li>下一步：仅新片段需腾空曲线时再跑。</li>
+<li>跑多久：按需单次。</li>
+<li>额度实测：12-27 11:06 登录时 GPU 剩 30 小时、TPU 20 小时（每周口径），此后消耗未复测。</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>ZCode<span class="tag grey">已退场</span></h2>
+<ul>
+<li>正在做：无，额度烧完暂退场。</li>
+<li>卡在哪：无可用额度；有新免费额度按临期先烧插回队首。</li>
+<li>额度实测：12-20 夜已烧完，剩 0。</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>机器 Altare Dallas / InstaBox<span class="tag">常开辅助 / 算力机</span></h2>
+<ul>
+<li>Altare：网关 mgy+agy、Capy Dock、国际版 DeepSeek、InstaBox CLI；重启后常驻不自启，靠保活每 15 分钟盯。额度：免费机未绑卡，4GiB/125%CPU/15GiB。</li>
+<li>InstaBox：4 核/8G/20G，空闲 30 分钟暂停可唤醒；进度页镜像在此。Make-It-Animatable 试绑包已备，陛下定先不开魔搭 GPU。</li>
+<li>卡点：Animation Rigging 脚锁定已隔离验证不进版（现行滑步 0）；李梓嘉权重回归排修复。</li>
 </ul>
 </div>
 
