@@ -6,7 +6,7 @@
 <meta http-equiv="Pragma" content="no-cache">
 <meta http-equiv="Expires" content="0">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
-<title>羽你同行 v153</title>
+<title>羽你同行 v154</title>
 <style>
   html,body{margin:0;padding:0;width:100%;height:100%;overflow:hidden;background:#0b1e2d;
     font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;
@@ -27,7 +27,7 @@
 <div id="wrap">
   <canvas id="unity-canvas" tabindex="-1"></canvas>
   <div id="loading">
-    <div style="font-size:20px;font-weight:600;">羽你同行 · 网页预览版 v153</div>
+    <div style="font-size:20px;font-weight:600;">羽你同行 · 网页预览版 v154</div>
     <div id="bar"><div id="fill"></div></div>
     <div id="tip">正在加载…首次打开约需下载二十几 MB，请用 Wi-Fi。建议横屏全屏游玩。</div>
   </div>
@@ -35,10 +35,10 @@
 </div>
 <script>
   // v60: stale bookmark self-heal. If the URL says ?v=31 but this page is
-  // v153, reload once under ?v=153 (uncached index), so the
+  // v154, reload once under ?v=154 (uncached index), so the
   // address bar and the running build can never disagree again.
   (function(){
-    var want = "153";
+    var want = "154";
     var m = /[?&]v=(\d+)/.exec(location.search);
     if (m && m[1] !== want) {
       var tries = 0;
@@ -51,7 +51,7 @@
     }
     try { sessionStorage.removeItem("vfix"); } catch(e) {}
   })();
-  var MANIFEST = {"files": [{"chunks": ["Build/WebGL.data.d003446c.000.b64", "Build/WebGL.data.d003446c.001.b64", "Build/WebGL.data.d003446c.002.b64", "Build/WebGL.data.d003446c.003.b64", "Build/WebGL.data.d003446c.004.b64", "Build/WebGL.data.d003446c.005.b64", "Build/WebGL.data.d003446c.006.b64", "Build/WebGL.data.d003446c.007.b64", "Build/WebGL.data.d003446c.008.b64", "Build/WebGL.data.d003446c.009.b64", "Build/WebGL.data.d003446c.010.b64", "Build/WebGL.data.d003446c.011.b64"], "sha256": "d003446ccc1e6b34779bb43ec7430f1d46b914073d017579ca0b1b92f2444fa7"}, {"chunks": ["Build/WebGL.wasm.190f00eb.000.b64", "Build/WebGL.wasm.190f00eb.001.b64"], "sha256": "190f00eb006f8d5656651e16073f7668ca8ef5e4c2b8599a53fcbd319f39d238"}, {"chunks": ["Build/WebGL.framework.js.9d4ab80e.000.b64"], "sha256": "9d4ab80e2659785a31503426fecbc477d821c1834839b7b59f51494fbe7e7f57"}]};
+  var MANIFEST = {"files": [{"chunks": ["Build/WebGL.data.1115274a.000.b64", "Build/WebGL.data.1115274a.001.b64", "Build/WebGL.data.1115274a.002.b64", "Build/WebGL.data.1115274a.003.b64", "Build/WebGL.data.1115274a.004.b64", "Build/WebGL.data.1115274a.005.b64", "Build/WebGL.data.1115274a.006.b64", "Build/WebGL.data.1115274a.007.b64", "Build/WebGL.data.1115274a.008.b64", "Build/WebGL.data.1115274a.009.b64", "Build/WebGL.data.1115274a.010.b64", "Build/WebGL.data.1115274a.011.b64"], "sha256": "1115274a3ac30f2b17b3cb5bad762bcb23f4ed9e0e61846a9632004e5bd838d0"}, {"chunks": ["Build/WebGL.wasm.fd195776.000.b64", "Build/WebGL.wasm.fd195776.001.b64"], "sha256": "fd195776e5f6fa9dbddc15b18f1594fd42749c168947c8cd3b0108e08d996dfc"}, {"chunks": ["Build/WebGL.framework.js.2e647aec.000.b64"], "sha256": "2e647aec31f291024123a89374bbb6210a96e0cd493adef4540d0bd40813c524"}]};
   var canvas = document.querySelector("#unity-canvas");
   var fill = document.querySelector("#fill");
   var loading = document.querySelector("#loading");
@@ -66,7 +66,7 @@
   MANIFEST.files.forEach(function(f){ totalChunks += f.chunks.length; });
   function fetchChunks(file){
     return Promise.all(file.chunks.map(function(name){
-      return fetch(name + "?v=153", {cache:"no-store"}).then(function(r){
+      return fetch(name + "?v=154", {cache:"no-store"}).then(function(r){
         if(!r.ok) throw new Error(name + " HTTP " + r.status);
         return r.text();
       }).then(function(t){
@@ -86,10 +86,10 @@
     var config = {
       dataUrl: urls[0], codeUrl: urls[1], frameworkUrl: urls[2],
       streamingAssetsUrl: "StreamingAssets",
-      companyName: "Rongxi", productName: "羽你同行", productVersion: "153"
+      companyName: "Rongxi", productName: "羽你同行", productVersion: "154"
     };
     var script = document.createElement("script");
-    script.src = "Build/WebGL.loader.js?v=153";
+    script.src = "Build/WebGL.loader.js?v=154";
     script.onload = function(){
       createUnityInstance(canvas, config, function(progress){
         fill.style.width = (60 + progress * 40) + "%";
